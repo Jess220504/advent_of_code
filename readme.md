@@ -1,6 +1,6 @@
 # Advent of code
 
-Total stars : 21/524
+#### ⭐ Total stars : 21/524 ⭐
 
 ### Progress by years :
 
