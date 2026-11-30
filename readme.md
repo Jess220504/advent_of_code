@@ -1,8 +1,8 @@
 # Advent of code
 
-#### ⭐ Total stars : 21/524 ⭐
+### ⭐ Total stars : 21/524 ⭐
 
-### Progress by years :
+## Progress by years :
 
 - 2015 : 4/50
 - 2016 : 0/50
@@ -18,7 +18,7 @@
 
 ## 2015
 
-#### Progress by days :
+### Progress by days :
 
 - Day 1 : 2/2
 - Day 2 : 2/2
@@ -35,7 +35,7 @@
 
 ## 2025
 
-#### Progress by days :
+### Progress by days :
 
 - Day 1 : 2/2
 - Day 2 : 2/2
